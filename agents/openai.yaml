@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Agent Delegate"
+  short_description: "派生并行子智能体，自动拆解任务并按角色路由执行，最后汇总为可直接使用的结果。"
+  default_prompt: "使用 $agent-delegate 先自动判断合适的 agent 角色，再把我的当前任务拆解后派生子智能体并行执行，最后汇总成可直接使用的结果。"
+
+policy:
+  allow_implicit_invocation: true
